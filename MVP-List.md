@@ -1,7 +1,5 @@
 # MVP List
 
-### Clevernote is an Evernote clone app designed with a React front-end and Rails back-end. Users will be able to create and save notes with dynamic styling, organize them into notebooks, and assign them tags/reminders for added utility.
-
 ### 1. Hosting on Heroku (12/19/2021, 1 day)
 
 ### 2. User Authentication/Notes (2 days)
