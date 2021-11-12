@@ -1,6 +1,6 @@
 # Schema
 
-# `users`
+## `users`
 
 |    **column name**   | **data type**   |             **details**           |
 |------------------|-------------|---------------------------------|
@@ -16,7 +16,7 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
-# `notes`
+## `notes`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -32,7 +32,7 @@
 * index on `user_id`
 * index on `notebook_id`
 
-# `notebooks`
+## `notebooks`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -47,7 +47,7 @@
 * index on `[:name, :user_id]` needs to be unique
 
 
-# `tags`
+## `tags`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -73,7 +73,7 @@
 * `note_tag` belongs to `tag`
 * [`tag_id`, `note_id`], unique needs to be true
 
-# `reminders`
+## `reminders`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
