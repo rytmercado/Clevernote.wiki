@@ -11,6 +11,8 @@
 
 * `user` has many `notes`
 * `user` has many `notebooks`
+* `user` has many `reminders`
+* `user` has many `tags`
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
@@ -27,6 +29,8 @@
 
 * `note` belongs to `user`
 * `note` belongs to `notebook`
+* `note` has many `reminders`
+* `note` has many `tags`
 * index on `user_id`
 * index on `notebook_id`
 
@@ -58,7 +62,7 @@
 * index on `user_id`
 * [`name`, `user_id`], unique needs to be true
 
-# `note_tags` (Join Table)
+## `note_tags` (Join Table)
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
