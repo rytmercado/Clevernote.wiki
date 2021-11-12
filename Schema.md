@@ -44,7 +44,7 @@
 * notebook belongs to user
 * notebook has many notes
 * index on `user_id`
-* index on `[:name, :user_id]` need to be unique
+* index on `[:name, :user_id]` needs to be unique
 
 
 # `tags`
@@ -58,7 +58,7 @@
 
 * tag belongs to user
 * index on `user_id`
-* [name, `user_id`], unique need to be true
+* [name, `user_id`], unique needs to be true
 
 # `note_tags` (Join Table)
 | **column name** | **data type** | **details**           |
@@ -71,7 +71,7 @@
 
 * note_tag belongs to note
 * note_tag belongs to tag
-* [`tag_id`, `note_id`], unique need to be true
+* [`tag_id`, `note_id`], unique needs to be true
 
 # `reminders`
 | **column name** | **data type** | **details**                    |
@@ -87,3 +87,4 @@
 * reminder belongs to a note
 * index on `user_id`
 * index on `note_id`
+* [`reminder_time`, `note_id`], unique needs to be true
