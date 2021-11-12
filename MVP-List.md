@@ -1,5 +1,3 @@
-## MVP List
-
 ### 1. Hosting on Heroku (12/19/2021, 1 day)
 
 ### 2. User Authentication/Notes (2 days)
