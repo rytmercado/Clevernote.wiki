@@ -2,4 +2,4 @@
 
 ## Clevernote Proposal
 * [MVP List](https://github.com/rytmercado/Clevernote/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/rytmercado/Clevernote/wiki/Schema)
