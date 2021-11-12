@@ -5,3 +5,6 @@
 ### Clevernote Proposal
 * [MVP List](https://github.com/rytmercado/Clevernote/wiki/MVP-List)
 * [Schema](https://github.com/rytmercado/Clevernote/wiki/Schema)
+* [Sample State](https://github.com/rytmercado/Clevernote/wiki/Sample-State)
+* [Frontend Routes](https://github.com/rytmercado/Clevernote/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/rytmercado/Clevernote/wiki/Backend-Routes)
