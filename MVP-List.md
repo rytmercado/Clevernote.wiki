@@ -5,19 +5,21 @@
 * users can be created with an email and password
 * users can login and logout
 * logged in users can create, edit and delete notes when logged in
+* Seed users and notes
 
 ### 3. Demo/Notebooks (2 days)
+* get baseline styling
 * users can login using the demo login button
 * users can create notebooks
 * logged in users can create and delete notebooks
 * logged in users can see the notes in their notebooks
 
-### 4. Tags/Reminders (1 day)
+### 4. Tags (2 day) Bonus: Reminders
 * users can create an assign tags and reminders
 * users can search by tags
 * reminders trigger a change of state
 
-### 5. Text Editing (3 days)
+### 5. Text Editing (2 days)
 * logged in users will have the option to style the text they write
   * font size, color, and style
   * highlight
