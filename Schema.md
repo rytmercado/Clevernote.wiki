@@ -11,10 +11,10 @@
 | `created_at`       | datetime    | not null                      |
 | `updated_at`       | datetime    | not null                      |
 
-* user has many notes
-* user has many notebooks
-* index on email, unique: true
-* index on session_token, unique: true
+* `user` has many `notes`
+* `user` has many `notebooks`
+* index on `email`, unique: true
+* index on `session_token`, unique: true
 
 # `notes`
 | **column name** | **data type** | **details**                    |
@@ -27,8 +27,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* note belongs to user
-* note belongs to notebook
+* `note` belongs to `user`
+* `note` belongs to `notebook`
 * index on `user_id`
 * index on `notebook_id`
 
@@ -41,8 +41,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* notebook belongs to user
-* notebook has many notes
+* `notebook` belongs to `user`
+* `notebook` has many `notes`
 * index on `user_id`
 * index on `[:name, :user_id]` needs to be unique
 
@@ -56,9 +56,9 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* tag belongs to user
+* `tag` belongs to `user`
 * index on `user_id`
-* [name, `user_id`], unique needs to be true
+* [`name`, `user_id`], unique needs to be true
 
 # `note_tags` (Join Table)
 | **column name** | **data type** | **details**           |
@@ -69,8 +69,8 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
-* note_tag belongs to note
-* note_tag belongs to tag
+* `note_tag` belongs to `note`
+* `note_tag` belongs to `tag`
 * [`tag_id`, `note_id`], unique needs to be true
 
 # `reminders`
@@ -83,8 +83,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* reminder belongs to a user
-* reminder belongs to a note
+* `reminder` belongs to a `user`
+* `reminder` belongs to a `note`
 * index on `user_id`
 * index on `note_id`
 * [`reminder_time`, `note_id`], unique needs to be true
