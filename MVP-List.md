@@ -18,7 +18,7 @@
 * users can create and assign tags
 * users can search by tags
 
-### 5. Text Editing (2 days)
+### 5. Rich-Text Editing (2 days)
 * logged in users will have the option to style the text they write
   * font size, color, and style
   * highlight
