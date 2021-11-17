@@ -10,19 +10,19 @@
 * DELETE /api/session - log out
 
 ## notes
-* GET /api/notes/:id - show a single note
+* GET /api/notes/:id - return a single note's data
 * POST /api/notes - create a single note
 * PATCH /api/notes/:id - update a note
 * DELETE /api/notes/:id - destroy a note
 
 ## notebooks
-* GET /api/notebooks/:id - show a single notebook
+* GET /api/notebooks/:id - return a single notebook's data
 * POST /api/notebooks - create a new notebook
 * PATCH /api/notebooks/:id - update a notebook
 * DELETE /api/notebooks/:id - destroy a notebook
 
 ## tags
-* GET /api/tags/:id - show a single tag
+* GET /api/tags/:id - return a single tag's data
 * POST /api/tags - create a new tag
 * PATCH /api/tags/:id - update a tag
 * DELETE /api/tags/:id - destroy a tag
