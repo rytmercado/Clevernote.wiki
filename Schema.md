@@ -74,19 +74,3 @@
 * `note_tag` belongs to `note`
 * `note_tag` belongs to `tag`
 * [`tag_id`, `note_id`], unique needs to be true
-
-## `reminders`
-| **column name** | **data type** | **details**                    |
-|-----------------|---------------|--------------------------------|
-| `id`            | integer       | not null, primary key          |
-| `reminder_time` | datetime      | not null                       |
-| `user_id`       | integer       | not null, indexed, foreign key |
-| `note_id`       | integer       | not null, indexed, foreign key |
-| `created_at`    | datetime      | not null                       |
-| `updated_at`    | datetime      | not null                       |
-
-* `reminder` belongs to a `user`
-* `reminder` belongs to a `note`
-* index on `user_id`
-* index on `note_id`
-* [`reminder_time`, `note_id`], unique needs to be true
