@@ -38,7 +38,7 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `name`          | string        | not null, indexed              |
+| `title`         | string        | not null, indexed              |
 | `user_id`       | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
@@ -46,7 +46,7 @@
 * `notebook` belongs to `user`
 * `notebook` has many `notes`
 * index on `user_id`
-* index on `[:name, :user_id]` needs to be unique
+* index on `[:title, :user_id]` needs to be unique
 
 
 ## `tags`
