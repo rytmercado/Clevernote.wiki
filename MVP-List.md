@@ -7,7 +7,7 @@
 * get baseline styling
 * users can login using the demo login button
 
-### 3. Notes/Notebooks (11/24-11/25/21, 2 days)
+### 3. Notes (11/24-11/25/21, 2 days)
 * logged in users can create, edit and delete notes when logged in
 * Seed users and notes
 
