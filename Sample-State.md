@@ -35,7 +35,7 @@
                     },
                    2: {
                        id: 2,
-                       email: "Sports",
+                       title: "Sports",
                        user_id: 2,
                     }
              },
