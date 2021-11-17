@@ -21,7 +21,7 @@
                     }
                    2: {
                        id: 2,
-                       email: "Best CFB team",
+                       title: "Best CFB team",
                        body: "Georgia Bulldogs",
                        user_id: 2,
                        notebook_id: 2,
