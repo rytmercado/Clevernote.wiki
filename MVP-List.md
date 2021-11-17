@@ -27,4 +27,4 @@
   * bold, italic, underline
 * users can add links and images to their notes
 
-### 7. Production README (12/21/21, 1 day)
+### 7. Production README (12/1/21, 1 day)
