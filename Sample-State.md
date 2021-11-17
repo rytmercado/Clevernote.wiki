@@ -49,7 +49,7 @@
                        id: 2,
                        name: "Second Tag",
                        user_id: 1,
-                    }
+                    },
              },
             noteTags: {
                    1: {
@@ -57,16 +57,7 @@
                        tag_id: 1,
                        note_id: 1,
                     }
-             },
-            reminders: {
-                   1: {
-                       id: 1,
-                       reminder_time: 2021-11-15T20:00:00.000Z,
-                       user_id: 1,
-                       note_id: 1,
-                    }
-             },
-      
+             },     
          },
        errors: {
             login: ["Incorrect email or password."]
