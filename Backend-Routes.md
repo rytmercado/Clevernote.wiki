@@ -21,7 +21,7 @@
 * `PATCH /api/notebooks/:id` - update a notebook
 * `DELETE /api/notebooks/:id` - destroy a notebook
 
-`## `tags
+## `tags`
 * `GET /api/tags/:id` - return a single tag's data
 * `POST /api/tags` - create a new tag
 * `PATCH /api/tags/:id` - update a tag
