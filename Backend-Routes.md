@@ -26,3 +26,5 @@
 * `POST /api/tags` - create a new tag
 * `PATCH /api/tags/:id` - update a tag
 * `DELETE /api/tags/:id` - destroy a tag
+
+Note: Index routes for notes, notebooks and tags are unnecessary as this will be rendered in the `api/users/show.json.jbuilder` view.
