@@ -5,8 +5,8 @@
 * `/signup`
     - `SessionForm`
 * `/notes` (`/notebooks/:id` for accessing notes filtered by notebook)
-    - `NavBarContainer`
-        * `TagContainer` (hidden)
+    - `NavBar`
+        * `Tags` (hidden)
     - `NotePageContainer`
         * `NoteIndex`
             - `NoteIndexItem`
@@ -15,8 +15,10 @@
             - `TextEditingBar`
             - `NoteBody`
 * `/notebooks`
+    - `NavBar`
+        * `Tags` (hidden)
     - `NotebookIndex`
-    - `NotebookIndexItem`
+        * `NotebookIndexItem`
 
 
 
