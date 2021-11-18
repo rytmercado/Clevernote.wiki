@@ -10,7 +10,7 @@
 * `DELETE /api/session` - log out
 
 ## `notes`
-* `GET /api/notes/:id` - return a single note of the current user's
+* `GET /api/notes/:id` - return a single note of the current user's and all of its tags
 * `POST /api/notes` - create a single note
 * `PATCH /api/notes/:id` - update a note
 * `DELETE /api/notes/:id` - destroy a note
@@ -21,7 +21,6 @@
 * `DELETE /api/notebooks/:id` - destroy a notebook
 
 ## `tags`
-* `GET /api/tags/` - return current user's tag data
 * `POST /api/tags` - create a new tag
 * `PATCH /api/tags/:id` - update a tag
 * `DELETE /api/tags/:id` - destroy a tag
